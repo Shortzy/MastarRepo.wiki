@@ -79,5 +79,38 @@ d) Snap Feature
 
 e) Nodes for Snap
 
-..
+**_Game Development:_**
+
+
+In order to implement the elements discussed in Game Design, two teams were formed: R&T (Rasm & Targama) and L&D (Laf & Dawaran).
+
+**R&T:**  This team is focused on implementing design mode. 
+
+_Rasm:_ This is the part where the player fills the scenes in order to draw tracks. 
+The initial challenge was to display some drawing on the screen. The team initially proposed using the brush. This is to change the color of every pixel recorded by the screen to the color of the line to be drawn. This is to trick the player into thinking s/he is drawing a line, but in reality we’re just playing with colors. The problem with this technique is that the line appears as a dotted line. This is because, when we swipe relatively fast, the screen does not record every single pixel swiped. If you draw slowly, it would be better, but very inconvenient. Instead, we used the trail renderer component. It’s the same idea, but the main difference is that Unity made this component fill gaps between recorded input coordinates. It does so accurately, but if we draw a curve, relatively fast, there may appear some pointy edges which should not be there. This is a challenge to be tackled. 
+
+_Targama:_ This is the part where the whole track gets translated into a real world object, or in our case a mesh. A mesh consists of a set of vertices which form triangles. Gathering these triangles forms our object. Any Object is a mesh, for example, a cube. From the mesh, we can make a collider and set a material. This the fundamental basis of Targama. From the recorded vertices during Rasm, we connect the dots with triangles, complete the triangles to make rectangles. Rectangles, connected with each other along the drawn path, form the whole scene.
+
+
+
+
+
+
+**L&D:** This team is focused on implementing play mode.
+
+Play mode includes primarily the vehicle driven. Using the Car Model from the Unity3D Standard Assets file, the team will work on understanding, revising and using the content of that model and its scripts to customize it in order to fit the required specifications of our game. Car controls include camera controls, drifting, speed and brake control, as well as a special button (for trial, TBD). 
+
+
+**_Production:_**
+
+Mastar Plan Working Hours: Starting July 14th: TBD
+
+Teams:
+
+R&T:  Amr & Azzazy & Mark(TBD)
+
+L&D: Ali & Mazen & Samy(TBD)
+
+Vehicle Modeling: Marwan
+
 
