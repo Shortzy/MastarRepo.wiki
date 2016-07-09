@@ -8,7 +8,9 @@ In this documentation, every aspect of the development process of MP1 will be co
 Game system, Game Design and Game Play discussed in meetings will be explained thoroughly. Code and Algorithms used will be explained step by step. Reference to the source code are available on GitHub.
 
 _MP1 =  Current Project._                               _TBD = To Be Discussed_ 
+
 **June 2016:**
+
  The team gathered in the Mastar Office 5 days per week to work on MP1. Game Design and development were the main focus of this month. 
 
 _Game Design:_
