@@ -15,15 +15,21 @@ _Game Design:_
 
 The whole scope is still in development. It is concluded that:
 
-**_1- The game has Play Mode and Design mode_**
-           Play Mode: The player drives a _vehicle_, dodges obstacles and  does the required to get to the finish line.
-           Design Mode: The player uses his finger, and given tools to design his very own map.
+**_1- The game has Play Mode and Design mode:_**
+
+Play Mode: The player drives a _vehicle_, dodges obstacles and  does the required to get to the finish line.
+
+Design Mode: The player uses his finger, and given tools to design his very own map.
 
 **_2- Play Mode Details:_**
-                     a) There can exist different types of vehicles ( Cars, Motorcycles..etc).
-                     b) While driving, there exists a special button. It can be universal for all vehicles or each vehicle can have its own special button. (TBD)
-                     c) Game Play is inclined to an arcade type of game play (e.g. Rocket League). Vehicle control is relatively easy.
-                     d) Arial Controls: 3D rotation mid air.
+
+a) There can exist different types of vehicles ( Cars, Motorcycles..etc).
+
+b) While driving, there exists a special button. It can be universal for all vehicles or each vehicle can have its own special button. (TBD)
+
+c) Game Play is inclined to an arcade type of game play (e.g. Rocket League). Vehicle control is relatively easy.
+
+d) Arial Controls: 3D rotation mid air.
 
 **_3- Design Mode Details:_**
 
@@ -51,20 +57,25 @@ k) Add Scene Button.
                      
 l) When editing one view of a scene, the other scene appears as a small window on the top left. This scene gets highlighted continuously along the progress of the scene being edited. This is to show the designer both dimensions of the inch being edited.
                      
-4- Scale of the track must enlarged and correctly implemented (TBD).
+**_4- Scale of the track must enlarged and correctly implemented (TBD)._**
 
-5- Many to One functions: Loops and curves (TBD).
+**_5- Many to One functions: Loops and curves (TBD)._**
 
-6- Tool Box: 
-                     a) Straight Line Tool
+**_6- Tool Box:_** 
 
-                     b) Zoom
+a) Straight Line Tool
 
-                     c) Pen
 
-                     d) Snap Feature
+b) Zoom
 
-                     e) Nodes for Snap
 
-                     (TBD'')
+c) Pen
+
+
+d) Snap Feature
+
+
+e) Nodes for Snap
+
+..
 
