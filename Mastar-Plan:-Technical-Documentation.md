@@ -31,7 +31,7 @@ b) While driving, there exists a special button. It can be universal for all veh
 
 c) Game Play is inclined to an arcade type of game play (e.g. Rocket League). Vehicle control is relatively easy.
 
-d) Arial Controls: 3D rotation mid air.
+d) Aerial Controls: 3D rotation mid air.
 
 **_3- Design Mode Details:_**
 
